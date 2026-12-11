@@ -1,0 +1,11 @@
+:root{--paper:#f5f8fc;--ink:#12284b;--accent:#1f5fbf;--pencil:#a7e3c4;--grid:#eaf0f8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0d1526;--ink:#e8eefb;--accent:#8fb4ff;--pencil:#7fd6ac;--grid:#121c31;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0d1526;--ink:#e8eefb;--accent:#8fb4ff;--pencil:#7fd6ac;--grid:#121c31;color-scheme:dark}
+.merek{display:flex;gap:12px;align-items:center}.merek img{width:48px;height:48px}.merek h1{font-size:clamp(1.5rem,5vw,2.2rem);margin:0}
+nav{flex-wrap:wrap;overflow:visible}.tab{min-height:44px;padding:8px 12px}
+.kartu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.kartu button{text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:14px;font-size:1rem;cursor:pointer}
+.kartu span{display:block;color:var(--soft);font-family:Literata,Georgia,serif;font-size:.92rem}
+.sheet{overflow-x:auto}
+.sheet{border-left-color:#2f9e6e}
+@media (max-width:560px){nav{gap:4px;margin:14px 0;padding-bottom:6px}.tab{font-size:.85rem;padding:6px 9px;border:1px solid var(--line);border-radius:8px}}
